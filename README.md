@@ -100,4 +100,5 @@ dengue-bolivar-sql-powerbi/
 ## Autor
 
 **Eber Rafael Ruiz Zamora** · Ingeniero de sistemas · Cartagena, Colombia
+
 Portafolio: [eber-ruiz-zamora.github.io](https://eber-ruiz-zamora.github.io)
